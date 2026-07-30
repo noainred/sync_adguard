@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Google OAuth 자격 증명 / 토큰은 절대 커밋하지 않는다
+credentials.json
+token.json
